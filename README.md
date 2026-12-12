@@ -1,7 +1,7 @@
 # 3D Gaussian Splatting 作品集
 
 在 GitHub Pages 上展示用 **3D Gaussian Splatting（3DGS）** 生成的 3D 模型。
-点击下面的示例即可在浏览器中实时查看、旋转、缩放模型（无需安装任何软件，手机也能看）。
+点击下面的示例即可在浏览器中实时查看、旋转、缩放模型。
 
 > 在线入口：`https://<你的用户名>.github.io/gaussian-splatting/`
 > （对仓库 `Tiny-Cube/gaussian-splatting`，就是 `https://tiny-cube.github.io/gaussian-splatting/`）
@@ -9,17 +9,16 @@
 ## ✨ 支持的格式（.ply / .sog / .spz）
 
 本仓库的查看器由开源的 [SuperSplat Viewer](https://github.com/playcanvas/supersplat-viewer) 驱动，
-原生支持你手上的三种格式：
+原生支持三种格式：
 
 | 格式 | 说明 | 展示建议 |
 | ---- | ---- | -------- |
 | **.ply** | 3DGS 标配输出（含 SH 球谐系数，画质最高） | 体积大，一般只在本地/训练查看 |
-| **.sog** ✅ | 单文件打包 + 压缩，体积小 | 👑 **你现在用的就是它，足够小，直接放仓库即可** |
+| **.sog** ✅ | 单文件打包 + 压缩，体积小 | 足够小，可直接放仓库 |
 | **.spz** ✅ | 官方高压缩展示格式（体积最小、加载最快，开源标准 KHR_gaussian_splatting） | 也很适合展示，可按需转换 |
 
-### ✅ 结论：用 .sog 展示就行
 
-你的 `.sog` 文件已经压缩过、体积小，可直接提交进仓库并由查看器加载，**不需要再做格式转换**。
+ `.sog` 文件已经压缩过、体积小，可直接提交进仓库并由查看器加载，**不需要再做格式转换**。
 如果某个模型想进一步减小体积（比如 .ply 很大），可以再转 `.spz`：
 
 > 转换工具（免费开源）：
@@ -45,7 +44,7 @@ gaussian-splatting/
 
 ## 🚀 使用方法（三步）
 
-1. **把你的 `.sog` 模型文件放进 `assets/models/`**（`.ply` / `.spz` 也支持，直接放即可）。
+1. **把 `.sog` 模型文件放进 `assets/models/`**（`.ply` / `.spz` 也支持，直接放即可）。
 
 2. **在 `assets/models/_list.json` 里登记模型**（支持多个）：
    ```json
